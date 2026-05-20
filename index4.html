@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Orycom Agency | العرض التسويقي لمطعم "كشرى الشيخ سعيد" | تحول رقمي مذهل</title>
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Arabic Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <!-- AOS Scroll -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Almarai', sans-serif;
+            background-color: #050505;
+            color: #f0ede8;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+        /* premium dark + gold theme with glassmorphism */
+        .glass-card {
+            background: rgba(18, 18, 22, 0.78);
+            backdrop-filter: blur(14px);
+            border-radius: 36px;
+            border: 1px solid rgba(212, 175, 55, 0.45);
+            transition: transform 0.25s ease;
+        }
+        .glass-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(212, 175, 55, 0.85);
+        }
+        .btn-gold {
+            background: linear-gradient(105deg, #D4AF37, #B8860B);
+            border: none;
+            padding: 14px 38px;
+            font-weight: 800;
+            font-size: 1.2rem;
+            border-radius: 60px;
+            color: #0a0a0a;
+            font-family: 'Almarai', sans-serif;
+            cursor: pointer;
+            box-shadow: 0 8px 22px rgba(212, 175, 55, 0.4);
+            transition: 0.2s;
+        }
+        .btn-gold:hover {
+            transform: scale(1.02);
+            background: linear-gradient(105deg, #E5C158, #D4AF37);
+            box-shadow: 0 12px 28px rgba(212, 175, 55, 0.6);
+        }
+        section {
+            padding: 90px 6%;
+        }
+        .section-title {
+            font-size: 2.7rem;
+            font-weight: 800;
+            background: linear-gradient(120deg, #FFFFFF, #D4AF37);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+        .badge-gold {
+            background: rgba(212, 175, 55, 0.18);
+            color: #D4AF37;
+            padding: 6px 18px;
+            border-radius: 40px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            display: inline-block;
+            margin-bottom: 20px;
+            backdrop-filter: blur(4px);
+        }
+        /* Hero specific for Koshary El Sheikh Saeed */
+        .hero-sheikh {
+            min-height: 100vh;
+            background: linear-gradient(115deg, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.6) 100%), url('https://images.unsplash.com/photo-1563379926898-05f4575a45d8?q=80&w=2070&auto=format') center/cover fixed;
+            display: flex;
+            align-items: center;
+        }
+        .stat-number {
+            font-size: 3.2rem;
+            font-weight: 800;
+            color: #D4AF37;
+            line-height: 1;
+        }
+        .plan-card {
+            background: rgba(0,0,0,0.7);
+            backdrop-filter: blur(10px);
+            border-radius: 28px;
+            padding: 26px;
+            border-right: 4px solid #D4AF37;
+        }
+        /* brand marquee */
+        .brand-marquee {
+            background: rgba(0,0,0,0.8);
+            backdrop-filter: blur(8px);
+            padding: 18px 0;
+            border-top: 1px solid rgba(212,175,55,0.5);
+            border-bottom: 1px solid rgba(212,175,55,0.5);
+            overflow: hidden;
+        }
+        .brand-track {
+            display: flex;
+            gap: 55px;
+            animation: scrollBrands 28s linear infinite;
+            width: max-content;
+        }
+        .brand-track span {
+            font-size: 1.2rem;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+        .brand-track i {
+            color: #D4AF37;
+            margin-left: 8px;
+        }
+        @keyframes scrollBrands {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        footer {
+            background: #020202;
+            padding: 40px 5%;
+            text-align: center;
+            border-top: 1px solid #D4AF3750;
+        }
+        @media (max-width: 768px) {
+            .section-title { font-size: 2rem; }
+            .hero-sheikh h1 { font-size: 2rem; }
+            section { padding: 60px 5%; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section – specifically for كشرى الشيخ سعيد -->
+    <div class="hero-sheikh" id="home">
+        <div class="container" style="width: 90%; max-width: 1300px; margin: 0 auto;">
+            <div data-aos="fade-up" data-aos-duration="1000">
+                <div class="badge-gold"><i class="fas fa-chart-line"></i> عرض حصري لـ #كشرى_الشيخ_سعيد</div>
+                <h1 style="font-size: 3.2rem; font-weight: 800; line-height: 1.3;">كشرى الشيخ سعيد يستحق يكون ترند رقم 1<br>أكل شعبي بجودة عالية محتاج شهرة تستحقه</h1>
+                <p style="font-size: 1.3rem; margin: 25px 0 20px; opacity: 0.9;">مع Orycom Agency هنحول "كشرى الشيخ سعيد" لظاهرة على السوشيال ميديا – محتوى فيروسي، زيادة طلبات هائلة، وولاء عملاء يفوق الخيال.</p>
+                <button class="btn-gold" onclick="document.getElementById('free-consult-sheikh').scrollIntoView({behavior:'smooth'})">أبدأ التعاون الآن <i class="fas fa-arrow-left"></i></button>
+                <div style="margin-top: 35px;"><i class="fas fa-medal" style="color:#D4AF37;"></i> أكثر من 100 مطعم ومشروع ثقة في Orycom – ودور "كشرى الشيخ سعيد" جه</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Social proof marquee with real restaurant brands -->
+    <div class="brand-marquee">
+        <div class="brand-track">
+            <span><i class="fas fa-utensils"></i> مطعم مؤمن | <i class="fas fa-utensils"></i> كشري مصر | <i class="fas fa-utensils"></i> الحاتي | <i class="fas fa-utensils"></i> طواحين الهوى</span>
+            <span><i class="fas fa-utensils"></i> بيتزا فايف | <i class="fas fa-utensils"></i> Yione Foods | <i class="fas fa-utensils"></i> الأندلس الصيني</span>
+            <span><i class="fas fa-utensils"></i> مطعم مؤمن | <i class="fas fa-utensils"></i> كشري مصر | <i class="fas fa-utensils"></i> الحاتي | <i class="fas fa-utensils"></i> طواحين الهوى</span>
+            <span><i class="fas fa-utensils"></i> بيتزا فايف | <i class="fas fa-utensils"></i> Yione Foods | <i class="fas fa-utensils"></i> الأندلس الصيني</span>
+        </div>
+    </div>
+
+    <!-- ABOUT ORYCOM AGENCY -->
+    <section>
+        <div class="container" style="max-width:1300px; margin:auto;">
+            <div class="badge-gold"><i class="fas fa-crown"></i> Orycom Agency – شريك التحول الرقمي</div>
+            <div class="section-title" data-aos="fade-up">نصنع من الأكل الشعبي ترندات لا تُنسى</div>
+            <div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center;">
+                <div style="flex: 1.4;" data-aos="fade-left">
+                    <p style="font-size:1.2rem; line-height:1.7;">وكالة أوريكوم المتخصصة في تسويق وإنتاج محتوى المطاعم المصرية. خبرة تتجاوز 100 علامة تجارية. نعرف إزاي نلمس قلوب المصريين ونحول أكل كشرى الشيخ سعيد لظهور مستمر على انستجرام وفيسبوك. بنصنع لك هوية رقمية تخلّي الزبون يجري يطلب منك.</p>
+                    <div style="margin-top: 35px; display: flex; gap: 35px; flex-wrap: wrap;">
+                        <div><strong style="color:#D4AF37; font-size:1.8rem;">100+</strong><br>مطعم عميل</div>
+                        <div><strong style="color:#D4AF37; font-size:1.8rem;">+380%</strong><br>متوسط نمو تفاعل</div>
+                        <div><strong style="color:#D4AF37; font-size:1.8rem;">فريق</strong><br>إخراج وترندات حصرية</div>
+                    </div>
+                </div>
+                <div style="flex: 1;" class="glass-card" style="padding: 32px; text-align:center;" data-aos="fade-right">
+                    <i class="fas fa-mosque" style="font-size: 3rem; color:#D4AF37;"></i>
+                    <h3 style="margin: 15px 0;">متخصصين في الكشرى والأكل البلدي</h3>
+                    <p>تصوير جذاب، ريلز فيروسية، وخطة محتوى تخلق طلب</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAIN POINTS – Koshary El Sheikh Saeed specific -->
+    <section style="background: #0c0b0a;">
+        <div class="container" style="max-width:1300px; margin:auto;">
+            <div class="badge-gold"><i class="fas fa-exclamation-triangle"></i> المشاكل اللي بتوقف نمو كشرى الشيخ سعيد</div>
+            <div class="section-title" data-aos="fade-up">ليه الناس لسة ما تعرفش إن عندكم أحلى كشرى؟</div>
+            <div class="grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(250px,1fr)); gap: 30px; margin-top: 40px;">
+                <div class="glass-card" style="padding: 30px; text-align:center;" data-aos="zoom-in"><i class="fas fa-instagram fa-2x" style="color:#D4AF37;"></i><h3>غياب الهوية الرقمية</h3><p>حسابات بدون محتوى، محدش يعرف إن عندكم أكل نظيف وأسعار خرافية.</p></div>
+                <div class="glass-card" style="padding: 30px; text-align:center;" data-aos="zoom-in" data-aos-delay="80"><i class="fas fa-chart-line fa-2x" style="color:#D4AF37;"></i><h3>وصول محدود جدًا</h3><p>الريلز ما تطلعش والمنافسين أخذين زباينك الجدد.</p></div>
+                <div class="glass-card" style="padding: 30px; text-align:center;" data-aos="zoom-in" data-aos-delay="160"><i class="fas fa-calendar-times fa-2x" style="color:#D4AF37;"></i><h3>نشر متقطع بدون خطة</h3><p>العروض الرهيبة بتضيع ومحدش يشوفها.</p></div>
+                <div class="glass-card" style="padding: 30px; text-align:center;" data-aos="zoom-in" data-aos-delay="240"><i class="fas fa-users-slash fa-2x" style="color:#D4AF37;"></i><h3>العملاء يروحوا لمطاعم تانية</h3><p>لما مش بتظهر قدامهم، غيرك بياخد مكانك في دماغهم.</p></div>
+            </div>
+            <p style="text-align:center; margin-top: 40px; font-size:1.2rem;"><strong>كل يوم بتأخير دخول عالم المحتوى الاحترافي = خسارة أرباح وأضعاف إيرادات.</strong></p>
+        </div>
+    </section>
+
+    <!-- OUR SOLUTION for Koshary Sheikh Saeed -->
+    <section>
+        <div class="container" style="max-width:1300px; margin:auto;">
+            <div class="badge-gold"><i class="fas fa-bullhorn"></i> حل Orycom لمطعم كشرى الشيخ سعيد</div>
+            <div class="section-title" data-aos="fade-up">هنخلي أسمك يترند فى كل محافظة</div>
+            <div class="grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(250px,1fr)); gap: 25px;">
+                <div class="glass-card" style="padding: 28px;"><i class="fas fa-video fa-2x" style="color:#D4AF37;"></i><h3>إنتاج Reels فيروسية</h3><p>فيديوهات لتحضير الكشرى بطريقة شيقة، وخلطات الصوص السرية، وتحديات الأكل الممتعة.</p></div>
+                <div class="glass-card" style="padding: 28px;"><i class="fas fa-camera-retro fa-2x" style="color:#D4AF37;"></i><h3>تصوير فوتوغرافي احترافي</h3><p>صور شهية لوجبات كشرى الشيخ سعيد تعكس الجودة والأصالة.</p></div>
+                <div class="glass-card" style="padding: 28px;"><i class="fas fa-chart-simple fa-2x" style="color:#D4AF37;"></i><h3>إدارة كاملة + تقارير أداء</h3><p>مراقبة يومية للنمو، ردود سريعة، وتحليل عائد الاستثمار.</p></div>
+                <div class="glass-card" style="padding: 28px;"><i class="fas fa-calendar-alt fa-2x" style="color:#D4AF37;"></i><h3>خطة محتوى موسمية</h3><p>عروض أيام الجمعات، شهر رمضان، والمناسبات الخاصة.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTENT PLAN DEMO – Weekly for Koshary El Sheikh Saeed -->
+    <section style="background: #0a0908;">
+        <div class="container" style="max-width:1300px; margin:auto;">
+            <div class="badge-gold"><i class="fas fa-calendar-week"></i> نموذج الخطة الأسبوعية – كشرى الشيخ سعيد</div>
+            <div class="section-title" data-aos="fade-up">هنخلي صفحتك تولد طلبات كل ساعة</div>
+            <div class="grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(300px,1fr)); gap: 30px;">
+                <div class="plan-card" data-aos="fade-up">
+                    <i class="fas fa-play-circle" style="font-size: 2rem; color:#D4AF37;"></i>
+                    <h3>3 Reels أسبوعياً 🔥</h3>
+                    <p>فيديو طريقة تحضير الكشرى السريع، ريلز "أكبر صحن عند الشيخ سعيد"، وتحدي الصوص الحار – كل ريلز يخلي العميل يطلب واتساب.</p>
+                </div>
+                <div class="plan-card" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-poster" style="font-size: 2rem; color:#D4AF37;"></i>
+                    <h3>2 Poster عروض خاصة</h3>
+                    <p>عرض "اتنين كشرى وسلطة ب ٥٠ جنيهاً"، خصم ٢٠٪ للطلب أونلاين، وتصميم باللمسة الذهبية.</p>
+                </div>
+                <div class="plan-card" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-story" style="font-size: 2rem; color:#D4AF37;"></i>
+                    <h3>حملات ستوري تفاعلية</h3>
+                    <p>استبيان "أيه أحلى إضافة عند الشيخ سعيد؟"، جولة في المطبخ، مسابقات عشاء مجاني – تزيد المحادثات والطلبات بنسبة 70%.</p>
+                </div>
+            </div>
+            <div class="glass-card" style="margin-top: 45px; padding: 20px; text-align: center;">
+                <i class="fas fa-charging-station"></i> النتيجة: كشرى الشيخ سعيد يبقى حديث الساعة في منطقتك وأكتر كشرى مطلوب أونلاين.
+            </div>
+        </div>
+    </section>
+
+    <!-- PROFIT IMPACT SECTION -->
+    <section>
+        <div class="container" style="max-width:1300px; margin:auto; text-align: center;">
+            <div class="badge-gold"><i class="fas fa-chart-line"></i> تأثير مباشر على أرباح كشرى الشيخ سعيد</div>
+            <div class="section-title" data-aos="fade-up">المحتوى الاحترافي = أضعاف أرباحك الحالية</div>
+            <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 60px; margin: 50px 0 30px;">
+                <div data-aos="flip-up"><div class="stat-number">+48%</div><div>نمو فى التفاعل</div></div>
+                <div data-aos="flip-up" data-aos-delay="100"><div class="stat-number">+32%</div><div>زيادة الطلبات الشهرية</div></div>
+                <div data-aos="flip-up" data-aos-delay="200"><div class="stat-number">+60%</div><div>ولاء وانتشار العلامة</div></div>
+            </div>
+            <p style="font-size:1.2rem;">بناءً على بيانات حقيقية: مطاعم كشرى ومطابخ شعبية حققت قفزات في الإيرادات بعد التعاقد مع Orycom.</p>
+        </div>
+    </section>
+
+    <!-- BEFORE / AFTER TRANSFORMATION – Koshary Sheikh Saeed -->
+    <section style="background: #0f0e0c;">
+        <div class="container" style="max-width:1300px; margin:auto;">
+            <div class="badge-gold"><i class="fas fa-exchange-alt"></i> رحلة التحول لكشرى الشيخ سعيد</div>
+            <div class="section-title" data-aos="fade-up">من مطعم غير معروف لترند يتكلموا عنه</div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px;">
+                <div class="glass-card" style="padding: 35px;" data-aos="fade-left">
+                    <i class="fas fa-frown" style="font-size: 2.5rem; color:#b87333;"></i>
+                    <h3 style="color:#b87333;">قبل Orycom</h3>
+                    <p>حسابات مهملة، بدون محتوى حقيقي، الوصول شبه معدوم، المبيعات ثابتة ومهددة بالانخفاض، والعملاء لا يعرفون عروضكم المميزة.</p>
+                </div>
+                <div class="glass-card" style="border-left: 3px solid #D4AF37; padding: 35px;" data-aos="fade-right">
+                    <i class="fas fa-fire" style="font-size: 2.5rem; color:#D4AF37;"></i>
+                    <h3 style="color:#D4AF37;">بعد Orycom</h3>
+                    <p>كشرى الشيخ سعيد يتحول لظاهرة في منطقتك، ريلز تتخطى 500 ألف مشاهدة، العروض تنفد قبل نهاية اليوم، أرباحك تتضاعف شهرياً وحجوزات العزومات مليانة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY US – DIFFERENTIATION -->
+    <section>
+        <div class="container" style="max-width:1300px; margin:auto; text-align: center;">
+            <div class="badge-gold"><i class="fas fa-gem"></i> ليه Orycom بالذات لمطعم كشرى الشيخ سعيد؟</div>
+            <div class="section-title" data-aos="fade-up">نفهم المطبخ المصري الأصيل ونعرف نخليه viral</div>
+            <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; margin-top: 40px;">
+                <div class="glass-card" style="width: 250px; padding: 28px;"><i class="fas fa-egg" style="font-size: 2rem; color:#D4AF37;"></i><h3>خبرة محلية</h3><p>عندنا تاريخ مع مطاعم الكشرى والفلافل.</p></div>
+                <div class="glass-card" style="width: 250px; padding: 28px;"><i class="fas fa-bolt" style="font-size: 2rem; color:#D4AF37;"></i><h3>سرعة تنفيذ</h3><p>التصوير يبدأ خلال 48 ساعة من الاتفاق.</p></div>
+                <div class="glass-card" style="width: 250px; padding: 28px;"><i class="fas fa-virus" style="font-size: 2rem; color:#D4AF37;"></i><h3>محتوى فيروسي مضمون</h3><p>نعرف صيحات التيك توك والريلز قبل الجميع.</p></div>
+                <div class="glass-card" style="width: 250px; padding: 28px;"><i class="fas fa-chart-line" style="font-size: 2rem; color:#D4AF37;"></i><h3>قياس العائد</h3><p>تقارير شفافة عن زيادة الأرباح.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOCIAL PROOF – testimonials -->
+    <section style="background: #0c0b0a;">
+        <div class="container" style="max-width:1300px; margin:auto;">
+            <div class="badge-gold"><i class="fas fa-comment-dots"></i> عملاء نجحوا مع أوريكوم</div>
+            <div class="section-title" data-aos="fade-up">ثقة المطاعم الكبرى في Orycom</div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px,1fr)); gap: 30px;">
+                <div class="glass-card" style="padding: 28px;"><i class="fas fa-quote-right" style="color:#D4AF37;"></i><p>“من أول شهر مع Orycom المبيعات زادت 47% والمطعم بقى معروف في كل حتة.”</p><h4>- مدير مطعم مؤمن</h4></div>
+                <div class="glass-card" style="padding: 28px;"><i class="fas fa-quote-right" style="color:#D4AF37;"></i><p>“الريلز اللي عملوها لسلسلة كشري مصر حققت انتشار خرافي، الطلبات اضعفت.”</p><h4>- مالك كشري مصر</h4></div>
+                <div class="glass-card" style="padding: 28px;"><i class="fas fa-quote-right" style="color:#D4AF37;"></i><p>“أفضل استثمار عملناه هو التعاقد مع Orycom – اتعلمنا إزاي نكون ترند حقيقي.”</p><h4>- Yione Foods</h4></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OFFER / PACKAGE – Koshary Sheikh Saeed Special -->
+    <section>
+        <div class="container" style="max-width:1300px; margin:auto;">
+            <div class="badge-gold"><i class="fas fa-gift"></i> الباقة المتكاملة: كشرى الشيخ سعيد يستحق الأفضل</div>
+            <div class="section-title" data-aos="fade-up">باقة "ترند الشيخ" الحصرية</div>
+            <div class="glass-card" style="padding: 45px; text-align: center; margin-top: 25px;" data-aos="flip-up">
+                <h2 style="font-size: 2rem;">📦 باقة "كشرى في كل بيت" من Orycom</h2>
+                <ul style="list-style: none; margin: 30px 0; font-size: 1.1rem; line-height: 2.2;">
+                    <li><i class="fas fa-check-circle" style="color:#D4AF37;"></i> 3 جلسات تصوير احترافي شهرياً (فيديو سينمائي + فوتوغرافي طعام)</li>
+                    <li><i class="fas fa-check-circle" style="color:#D4AF37;"></i> 12 ريلز شهرياً + 8 بوستات جرافيك عروض وخصومات</li>
+                    <li><i class="fas fa-check-circle" style="color:#D4AF37;"></i> إدارة كاملة لحسابات انستجرام وفيسبوك – ردود سريعة ونشر يومي</li>
+                    <li><i class="fas fa-check-circle" style="color:#D4AF37;"></i> خطة محتوى أسبوعية مبنية على تحليل ترندات الأكل المصري</li>
+                    <li><i class="fas fa-check-circle" style="color:#D4AF37;"></i> تقارير أداء أسبوعية ورؤى لتحسين المبيعات</li>
+                </ul>
+                <div class="btn-gold" onclick="document.getElementById('free-consult-sheikh').scrollIntoView({behavior:'smooth'})">اطلب استشارتك المجانية</div>
+                <p style="margin-top: 25px;">عروض خاصة لمطاعم الكشرى – تبدأ من 12,500 جنيه شهرياً، عائد استثمار يتخطى 380%</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- STRONG CTA SECTION -->
+    <section id="free-consult-sheikh" style="background: linear-gradient(125deg, #000000dd, #1e1a0d), url('https://images.unsplash.com/photo-1563379926898-05f4575a45d8?q=80&w=2070&auto=format'); background-blend-mode: overlay; background-size: cover;">
+        <div class="container" style="max-width: 1000px; margin: auto; text-align: center;">
+            <div class="badge-gold"><i class="fas fa-star-of-life"></i> الفرصة لمطعم كشرى الشيخ سعيد</div>
+            <h2 style="font-size: 2.5rem; font-weight: 800;">خلّى "كشرى الشيخ سعيد" يبقى الترند الأول فى المنطقة ويضاعف أرباحه</h2>
+            <p style="font-size: 1.3rem; margin: 25px 0;">احجز استشارة مجانية مع كبار خبراء Orycom. هنحلل وضعك الحالي ونقدم لك خطة نمو مخصصة تزيد مبيعاتك وتخلي اسم كشرى الشيخ سعيد على كل لسان.</p>
+            <button class="btn-gold" style="font-size: 1.4rem; padding: 16px 45px;" id="finalSheikhCta">احجز استشارة مجانية <i class="fas fa-arrow-left"></i></button>
+            <p style="margin-top: 30px;"><i class="fas fa-clock"></i> العرض محدود: أول مطعم كشرى يتم تدقيق حسابه مجاناً واحترافياً.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Orycom Agency – التسويق والإنتاج الإعلامي للمطاعم المصرية. شريك النجاح لـ كشرى الشيخ سعيد وكل المطاعم الأصيلة.</p>
+        <p style="margin-top: 12px;"><i class="fab fa-instagram"></i> @orycom.agency &nbsp; <i class="fab fa-tiktok"></i> orycom_eg &nbsp; <i class="fas fa-phone-alt"></i> 010 6888 2288</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true, offset: 80 });
+
+        // all CTA scroll to consultation
+        const consultSection = document.getElementById('free-consult-sheikh');
+        document.querySelectorAll('.btn-gold').forEach(btn => {
+            if(btn.id !== 'finalSheikhCta') {
+                btn.addEventListener('click', () => consultSection.scrollIntoView({ behavior: 'smooth' }));
+            }
+        });
+        document.getElementById('finalSheikhCta').addEventListener('click', () => {
+            alert("✅ شكراً لاهتمامك يا صاحب مطعم كشرى الشيخ سعيد! فريق Orycom سيتواصل معك خلال 24 ساعة لتحديد موعد الاستشارة المجانية. استعد لتحول مطعمك لأيقونة ترند.");
+        });
+    </script>
+</body>
+</html>
